@@ -1,0 +1,13 @@
+extracted-firmware/
+*.bin
+*.cnt
+*.dat
+*.mdt
+*.b0*
+*.b1*
+*.b2*
+*.so
+*.apk
+*.keystore
+build/
+.DS_Store
