@@ -7,6 +7,7 @@ Contains open-source helper configs, firmware extraction script, triple-boot swi
 ## Contents
 
 - `scripts/extract-firmware.sh` — pulls `WCNSS_*`, `adsp.*`, `wcnss.*`, and `venus.*` directly from your own SM-T385 via ADB.
+- `scripts/to-gnome` — switches `cache/extlinux/extlinux.conf` to **Ubuntu 24.04 GNOME** (`LABEL=gnome-root`) and reboots (POSIX `'\002'`).
 - `scripts/to-server` — switches `cache/extlinux/extlinux.conf` to **Ubuntu 24.04 Server** (`LABEL=server-root`) and reboots.
 - `scripts/to-desktop` — switches `cache/extlinux/extlinux.conf` back to **Ubuntu 24.04 Desktop** and reboots.
 - `audio/HiFi.conf` — PipeWire/ALSA UCM config routing audio to the `NXP TFA9890` bottom loudspeaker (requires `qcom,sd-lines = <0>;` in the kernel DTS).
